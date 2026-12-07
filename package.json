@@ -1,5 +1,16 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×S¢Ö¥¢ëiºÙbë5{
+{
   "name": "shopledger",
   "version": "0.8.4",
   "description": "Internal wholesale & retail billing, inventory, and khata ledger for Corner Shop",
- ã›h‘éì¶»§q«^t˜]]Üˆˆ”›Ú]›Ú]ÚÜYÙ\‹š[˜[Yˆ‹ˆ›XÙ[œÙHˆ’TĞÈ‹ˆ™\[™[˜ÚY\ÈˆÂˆ˜›ÙK\\œÙ\ˆˆ—ŒKŒNKŒ‹ˆ™^™\ÜÈˆ—ŒMËŒH‚ˆBŸB
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rohit <rohit@shopledger.invalid>",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.19.0",
+    "express": "^4.17.1"
+  }
+}
